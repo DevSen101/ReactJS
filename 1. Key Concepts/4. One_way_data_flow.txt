@@ -1,0 +1,31 @@
+### React Key Concept 3: **Uni-Directional Data Flow**
+
+1. **What is Uni-Directional Data Flow?**
+
+   * In React, data flows **in one direction only**: from **state → components → DOM**.
+   * Any change in the app must first update the **state**, and React updates the UI accordingly.
+   * Data cannot flow upward from child components to parent components automatically.
+
+2. **Virtual DOM**
+
+   * React creates a **virtual DOM** — a JavaScript representation of the actual DOM.
+   * This virtual DOM acts as a **blueprint** for how the real DOM should look.
+   * When the state changes, React compares the virtual DOM with the previous version and **efficiently updates only the necessary parts** of the real DOM.
+
+3. **State-Driven UI**
+
+   * State holds all the data of the app (e.g., user login status, friends list).
+   * Components render based on the current state.
+   * Example: Clicking a “Sign Up” button updates the state → React re-renders the component → DOM updates.
+
+4. **Benefits of Uni-Directional Flow**
+
+   * **Predictable updates:** Changes are easier to track because data flows in one direction.
+   * **Easier debugging:** Bugs can be traced to where the state lives without checking the entire app.
+   * **Simpler architecture:** Avoids the confusion of bi-directional bindings or circular updates (common in AngularJS).
+
+5. **Key Takeaways**
+
+   * State is the **single source of truth**.
+   * Components react to state changes automatically.
+   * Restricting data flow to one direction improves **clarity**, **maintenance**, and **debugging**.

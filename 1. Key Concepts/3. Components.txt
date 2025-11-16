@@ -1,0 +1,43 @@
+### React Key Concept 2: Components
+
+1. **Component-Based Architecture**
+
+   * React builds websites like **Lego blocks** using **reusable components**.
+   * Each component represents a small piece of the UI (e.g., profile picture, navigation bar, add button).
+   * Components can contain other components, forming a hierarchy of **nested components**.
+
+2. **Reusability**
+
+   * Components can be reused across different parts of the app or even across projects.
+   * Libraries like **Material UI**, **React Bootstrap**, and **Blueprint** provide ready-made reusable components.
+
+3. **Components as Functions or Classes**
+
+   * Components are **plain JavaScript functions** or **classes**.
+   * They receive input called **props** and return JSX (JavaScript + HTML-like syntax).
+   * JSX allows building complex UI in a readable, declarative way.
+
+4. **State and Components**
+
+   * The **state** of an app (data describing the app) determines what components display.
+   * Example: User login status, list of friends, etc.
+   * Components automatically update based on the state.
+
+5. **React Developer Tools**
+
+   * Chrome extension for inspecting components in a React app.
+   * Shows the **component hierarchy** instead of raw HTML.
+   * Useful for debugging and understanding component structure.
+
+6. **Custom Tags and JSX**
+
+   * React uses **custom XML-like tags** for components.
+   * Behind the scenes, these are rendered as regular HTML elements.
+   * Example: `<Header />`, `<Footer />`, `<FilteredList />` are all React components.
+
+7. **Benefits of Component Architecture**
+
+   * Easy to **reuse** and **share components**.
+   * Reduces duplicate code and speeds up development.
+   * Supports modular and maintainable design.
+   * Third-party components (like date pickers) can be easily integrated.

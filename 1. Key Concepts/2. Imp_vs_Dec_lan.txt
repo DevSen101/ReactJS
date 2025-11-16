@@ -1,0 +1,37 @@
+### React Key Concept 1: Don’t Touch the DOM
+
+1. **DOM Basics**
+
+   * **DOM (Document Object Model)**: Tree-like representation of the webpage.
+   * JavaScript manipulates the DOM to update the page (e.g., `innerHTML`, `getElementById`).
+   * Traditional approach: **imperative** – manually update DOM for every event.
+
+2. **Problems with Imperative DOM Manipulation**
+
+   * Updates involve multiple steps for each event (e.g., login → update profile → show friends → update chat).
+   * Hard to track relationships between events and states.
+   * DOM manipulation is **expensive**: browser must **repaint** and **reflow** after changes.
+
+3. **React’s Declarative Approach**
+
+   * React manages the DOM automatically.
+   * Developers **declare the state of the app**, and React handles DOM updates efficiently.
+   * You do not manually manipulate the DOM anymore.
+
+4. **How It Works**
+
+   * Create a **JavaScript object** that represents the desired state of the app.
+   * React maintains a blueprint and **reacts** to changes in state.
+   * Updates the DOM in the **most efficient way** based on the declared state.
+
+5. **Benefits of Declarative Programming**
+
+   * Less complexity.
+   * Fewer bugs and edge cases.
+   * Faster development and better code quality.
+   * Centralized management of all possible app states.
+
+6. **Origin of the Name “React”**
+
+   * React “reacts” to the app’s state changes and updates the UI automatically.
+   * The name emphasizes **reacting to state/data** rather than manually changing the DOM.

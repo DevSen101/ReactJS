@@ -1,0 +1,58 @@
+### Frontend Development Before React
+
+1. **Early Web (90s – early 2000s)**
+
+   * Websites used **HTML, CSS, and basic JavaScript**.
+   * JavaScript allowed simple interactivity, like submitting forms to the server.
+   * Each page request fetched a new HTML file from the server.
+
+2. **Browser Compatibility Issues**
+
+   * Different browsers behaved differently.
+   * Developers had to adjust JavaScript for each browser.
+
+3. **jQuery Introduction**
+
+   * jQuery simplified DOM manipulation across browsers.
+   * Provided a **unified API** to interact with elements, update content, and handle events.
+
+4. **Rise of Larger Applications**
+
+   * Websites became more like apps (e.g., Facebook).
+   * Simple page-by-page reloads were not enough.
+   * JavaScript files grew larger and more complex.
+
+5. **Single Page Applications (SPAs)**
+
+   * Libraries like **Backbone.js** and technologies like **AJAX** allowed SPAs.
+   * SPAs load the app once and update content dynamically without full page reloads.
+   * Focus shifted from HTML files to JavaScript managing the DOM.
+
+6. **AngularJS (2010)**
+
+   * Created by Google for building large applications.
+   * Introduced **MVC (Model-View-Controller)** structure for better organization.
+   * Allowed multiple developers to work on large projects.
+   * Complexity grew with bigger apps, making debugging and maintenance harder.
+
+7. **Challenges with Large Frontend Apps**
+
+   * Users interact with multiple parts of the UI that affect each other.
+   * Large teams and codebases became hard to manage.
+   * Good architecture and organized code became essential.
+
+8. **Birth of React (2013)**
+
+   * Created by Facebook to solve frontend complexity.
+   * Introduced new principles for building front-end apps efficiently.
+   * Quickly gained popularity due to better maintainability and developer experience.
+
+9. **AngularJS Rewrite (2014)**
+
+   * AngularJS team rewrote the framework as Angular.
+   * During this transition, many developers migrated to React.
+
+10. **React Adoption and Popularity**
+
+    * Supported by Facebook and large companies: Airbnb, Uber, Netflix, Twitter, Reddit, PayPal, etc.
+    * Key principles of React made it widely adopted globally.
